@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>JFS Topography CAD V16 – W. Campos</title><style>
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>JFS Topography CAD V17 – W. Campos</title><style>
 *{box-sizing:border-box}body{margin:0;background:#eef1ee;color:#163631;font:15px/1.45 "Segoe UI",sans-serif}header{padding:12px 3vw;background:#163e38;color:white;font-size:20px;font-weight:600}nav{display:flex;flex-wrap:wrap;background:#fff;border-bottom:1px solid #b8c8c1;padding:0 2vw}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #88a39a;background:#f5faf7;border-radius:4px;color:#173f36;padding:7px 12px}button:disabled{opacity:.5;cursor:default}nav button{border:0;border-radius:0;padding:12px 15px}nav button[aria-current=true]{background:#deece5;box-shadow:inset 0 -3px #196d54}main{max-width:1380px;margin:auto;padding:12px 2vw}h1{font-size:24px}h2{font-size:18px}h1,h2{margin:0 0 12px}section,aside,article{background:white;padding:16px;border:1px solid #c9d4ce;border-radius:6px;margin:10px 0}label{display:inline-flex;flex-direction:column;gap:3px;margin:4px 10px 8px 0}label:has(input[type=checkbox]){display:inline-block}input,select{max-width:100%;padding:5px}input[type=number]{width:95px}.layout{display:grid;grid-template-columns:minmax(220px,290px) minmax(0,1fr);gap:12px}.scroll{max-height:290px;overflow:auto}table{border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{border:1px solid #cdd8d2;padding:4px 10px}th{background:#e6eee8}output{display:block;margin:8px 0;color:#204e40}#map{width:100%;height:58vh;background:#fbfcf8;display:block}#chart,#crossChart{width:100%;height:320px}small{color:#425e55}[hidden]{display:none!important}@media(max-width:750px){.layout{grid-template-columns:1fr}nav button{padding:8px}}
 #cajetin td:first-child,#cajetin th:first-child{position:sticky;left:0;background:#e6eee8;font-weight:600}
 :root{--bg:#131b24;--panel:#222d39;--line:#3a495a;--ink:#dce6ef;--accent:#54c9bc}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);height:100vh;overflow:hidden;font:13px Segoe UI,Arial,sans-serif;display:flex;flex-direction:column}header{background:#101720;padding:10px 16px;font-size:15px;letter-spacing:.3px}nav{background:#283543;padding:0 8px;border-color:var(--line);flex-shrink:0}nav button{padding:9px 13px;color:var(--ink);background:none}nav button[aria-current=true]{background:#394d60;box-shadow:inset 0 -3px var(--accent)}button,input,select{background:#18222d;color:var(--ink);border:1px solid #46586a;border-radius:4px;padding:7px;min-width:0}button:hover:not(:disabled){background:#3a5163}button:disabled{opacity:.35}main{max-width:none;margin:0;padding:0;flex:1;min-height:0;display:grid;grid-template-columns:310px minmax(0,1fr) 240px;grid-template-rows:minmax(0,1fr) 30px;gap:0}#status{grid-column:1/-1;grid-row:2;margin:0;padding:6px 12px;background:#263544;color:var(--ink);overflow:auto}#leftDock,#rightDock{background:var(--panel);overflow:auto;padding:10px;border-right:1px solid var(--line);min-width:0}#rightDock{border-left:1px solid var(--line);border-right:0}#workspace{display:flex;flex-direction:column;min-width:0;min-height:0;background:#101820}#viewport{position:relative;flex:1;min-height:0;overflow:hidden}#map{width:100%;height:100%;background:#101820;touch-action:none;display:block}#viewbar,#quickbar{display:flex;gap:5px;flex-wrap:wrap;padding:6px;background:#293746;border-bottom:1px solid var(--line)}#quickbar{flex-shrink:0}#viewbar button.active,#quickbar button.active{border-color:var(--accent);color:var(--accent)}#coords{padding:5px 10px;background:#202d39;font-variant-numeric:tabular-nums}section,aside,article{background:transparent;border:0;padding:8px 0;margin:0;border-radius:0}h1{font-size:17px}h2{font-size:14px;color:var(--accent);margin:12px 0 8px}label{display:flex;gap:4px;margin:6px 0}label:has(input[type=checkbox]){display:flex;flex-direction:row;align-items:center}input[type=number]{width:100%}small,p,output{color:#b9c9d8}output{white-space:pre-wrap}th,td{border-color:var(--line);padding:5px}th,#cajetin td:first-child,#cajetin th:first-child{background:#344557;color:var(--ink)}.scroll{max-height:200px}.layout{display:block}#profileDock{max-height:46%;overflow:auto;background:#e8eef1;color:#163631;padding:8px;flex-shrink:0}#profileDock small,#profileDock output{color:#204e40}#profileDock canvas{height:240px}#profileDock table{color:#163631}#profileDock th{color:white}#profileDock #cajetin td:first-child{color:white}#stats{display:block;padding:6px 10px}#emptyHint{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none;color:#8ca3b7}#emptyHint strong{font-size:20px;color:#c0d4e5}#rightDock .metric{background:#18232e;padding:10px;margin:6px 0;border-left:3px solid var(--accent);overflow-wrap:anywhere}#rightDock .metric b{display:block;font-size:17px;margin-top:4px}#rightDock .cut{border-color:#ef8880}#rightDock .fill{border-color:#69d4a3}#tree button{display:block;width:100%;text-align:left;margin:4px 0}#measureResult{white-space:pre-wrap;line-height:1.6}body.hide-left main{grid-template-columns:0 minmax(0,1fr) 240px}body.hide-right main{grid-template-columns:310px minmax(0,1fr) 0}body.hide-left.hide-right main{grid-template-columns:0 minmax(0,1fr) 0}body.hide-left #leftDock,body.hide-right #rightDock{padding:0;visibility:hidden}body.light{--bg:#e5ebf0;--panel:#f2f5f8;--line:#b7c4cf;--ink:#243746;--accent:#007e79}body.light button,body.light input,body.light select{background:#fff;color:#243746}body.light small,body.light p,body.light output{color:#42566a}body.light #rightDock .metric{background:#e0e8ef}body.light nav,body.light #quickbar,body.light #viewbar{background:#d1dde7}body.light nav button[aria-current=true]{background:#fff}body.light #status{color:white} @media(max-width:850px){main{grid-template-columns:240px minmax(0,1fr) 0}#rightDock{padding:0;visibility:hidden}body.hide-left main{grid-template-columns:0 minmax(0,1fr) 0}} 
@@ -276,7 +276,7 @@ function addCell(r,area,delta,tol){
  else if(delta< -tol){r.cutArea+=area;r.cut-=area*delta;}
  else r.neutralArea+=area;
 }
-function commonCellVolume(first,second,h,tol){
+function commonCellVolume(first,second,h,tol,visitCell){
  if(!Number.isFinite(h)||h<=0)throw Error('Introduce una dimensión de celda positiva.');
  if(!Number.isFinite(tol)||tol<0)throw Error('La tolerancia debe ser cero o positiva.');
  function bounds(faces){
@@ -294,11 +294,11 @@ function commonCellVolume(first,second,h,tol){
   const k=j*nx+i;
   const sum=z=>z[k]+z[k+1]+z[k+nx]+z[k+nx+1];
   const delta=(sum(B)-sum(A))/4;
-  if(Number.isFinite(delta))addCell(r,h*h,delta,tol);
+  if(Number.isFinite(delta)){addCell(r,h*h,delta,tol);if(visitCell)visitCell((i0+i)*h,(j0+j)*h,h,h,delta);}
  }
  return r;
 }
-function commonMLLVolume(a,b,tol){
+function commonMLLVolume(a,b,tol,visitCell){
  if(!Number.isFinite(tol)||tol<0)throw Error('La tolerancia debe ser cero o positiva.');
  for(const [coord,step] of [['x0','dx'],['y0','dy']]){
   if(Math.abs(a[step]-b[step])>a[step]*1e-7)throw Error('Las mallas deben tener el mismo paso.');
@@ -312,6 +312,7 @@ function commonMLLVolume(a,b,tol){
   if(!ids.every(k=>A.has(k)&&B.has(k)))continue;
   const sum=m=>ids.reduce((s,k)=>s+m.get(k),0);
   addCell(r,a.dx*a.dy,(sum(B)-sum(A))/4,tol);
+  if(visitCell)visitCell(a.x0+i*a.dx,a.y0+j*a.dy,a.dx,a.dy,(sum(B)-sum(A))/4);
  }
  return r;
 }
@@ -572,15 +573,18 @@ $('activate').onclick=()=>{
  $('guide').textContent='Pulsa Dibujar eje para obtener un perfil en la superficie seleccionada.';message('Superficie activa: '+a.name);volMessage(a.name+' en planta.');
 };
 $('calculate').onclick=()=>{
+ resetReport17();
  try{const a=library[$('initial').selectedIndex],b=library[$('final').selectedIndex];
  if(!a||!b||a===b)throw Error('Selecciona dos terrenos distintos.');
  if(!!a.grid!==!!b.grid)throw Error('Selecciona dos mallas MLL o dos superficies PUN/SUP.');
- const h=cellSize.valueAsNumber,tol=heightTol.valueAsNumber;const r=a.grid?commonMLLVolume(a.grid,b.grid,tol):commonCellVolume(a.faces,b.faces,h,tol);
+ const h=cellSize.valueAsNumber,tol=heightTol.valueAsNumber;
+ const capture=prepareReport17(a,b,tol);
+ const r=a.grid?commonMLLVolume(a.grid,b.grid,tol,capture.visit):commonCellVolume(a.faces,b.faces,h,tol,capture.visit);
  if(!r.area)throw Error('No hay área común evaluable.');
  const n=v=>v.toLocaleString('es-CL',{minimumFractionDigits:3,maximumFractionDigits:3});
  const report=[a.name+' → '+b.name,'Dimensión de celda: '+(a.grid?n(a.grid.dx)+' × '+n(a.grid.dy):n(h))+' m · Tolerancia: '+n(tol)+' m',
  'Desmonte: '+n(r.cut)+' m³','Terraplén: '+n(r.fill)+' m³','Diferencia (desmonte − terraplén): '+n(r.cut-r.fill)+' m³','Área de desmonte: '+n(r.cutArea)+' m²','Área de terraplén: '+n(r.fillArea)+' m²','Área dentro de tolerancia: '+n(r.neutralArea)+' m²','Área común de celdas completas: '+n(r.area)+' m²'];
- $('volResult').style.whiteSpace='pre-line';volMessage(report.join('\n')); }catch(e){volMessage(e.message);}
+ $('volResult').style.whiteSpace='pre-line';volMessage(report.join('\n')); finishReport17(a,b,h,tol,r,capture); }catch(e){resetReport17();volMessage(e.message);}
 };
 
 for(const id of ['cellSize','heightTol'])$(id).oninput=()=>volMessage("Parámetros modificados. Pulsa Calcular volumen.");
@@ -1165,5 +1169,131 @@ const dl16=el('dialog','v16download',document.body);const dlTitle16=el('h2',null
 function downloadAnchor16(a){const url=a.href;const name=a.download;if(!url.startsWith('blob:')){a.click();return}if(dlURL16&&dlURL16!==url)release16();dlURL16=url;dlLink16.href=url;dlLink16.download=name;dlLink16.textContent='Descargar '+name;document.body.append(a);try{a.click()}catch(e){message('Descarga automática no disponible. Usa el enlace manual.')}finally{a.remove()}if(embedded16||/iPad|iPhone|iPod/.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent)){if(!dl16.open)dl16.showModal()}else{setTimeout(()=>{if(dlURL16===url&&!dl16.open)release16()},60000)}}
 // Network timeouts and fallback; no external library required for basic CAD.
 script14=function(url){return new Promise((resolve,reject)=>{const s=document.createElement('script');let finished=false;const done=(err)=>{if(finished)return;finished=true;clearTimeout(timer);if(err){s.remove();reject(err)}else resolve()};const timer=setTimeout(()=>done(Error('Tiempo de conexión agotado')),15000);s.src=url;s.async=true;s.onload=()=>done();s.onerror=()=>done(Error('No se pudo cargar la biblioteca'));document.head.append(s)})};
+
+
+// V17 | Informe técnico de cubicación. La captura gráfica observa las mismas
+// celdas aceptadas por el cálculo original, sin alterar sus totales ni XYZ.
+let report17=null, reportPages17=[];
+const rptCss17=el('style',null,document.head);
+rptCss17.textContent=`
+#report17dialog{width:min(950px,calc(100vw - 22px));max-width:none;padding:18px;box-sizing:border-box;height:min(91dvh,1000px);background:var(--panel);color:var(--ink)}
+#report17dialog .rpt17bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;position:sticky;top:-18px;background:var(--panel);padding:10px 0;z-index:2}
+#report17dialog h2{font-size:20px;margin:0;flex:1}#report17dialog .rpt17fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#report17dialog .rpt17fields label{min-width:0}#report17dialog textarea{width:100%;box-sizing:border-box;resize:vertical}
+#report17dialog #rpt17preview{display:grid;gap:12px;justify-items:center;padding:12px;background:#78909c33}
+#report17dialog canvas{width:min(100%,720px);height:auto;box-shadow:0 2px 8px #0004;background:white}
+#rpt17metrics{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0}#rpt17metrics div{border:1px solid var(--line);border-left:4px solid #3387b4;padding:8px;border-radius:5px;overflow-wrap:anywhere}
+#rpt17metrics b{display:block;font-size:19px;font-variant-numeric:tabular-nums}#report17open,#report17download{background:#126a91;color:white;border-color:#3094bf;font-weight:700}#report17dialog button{min-height:38px}
+@media(max-width:600px){#report17dialog{padding:9px}#report17dialog .rpt17fields{grid-template-columns:1fr}#report17dialog .rpt17bar{top:-9px}#report17dialog .rpt17bar h2{flex-basis:100%}}
+`;
+const rptDialog17=el('dialog','report17dialog',document.body);
+rptDialog17.innerHTML='<div class="rpt17bar"><h2>Informe técnico de cubicación</h2><button id="report17download">Descargar PDF</button><button id="report17refresh">Actualizar vista previa</button><button id="report17close">Cerrar</button></div><p id="rpt17status"></p><div class="rpt17fields"><label>Proyecto / obra<input id="rpt17project" maxlength="100" placeholder="Nombre del proyecto"></label><label>Responsable<input id="rpt17author" maxlength="70" placeholder="Nombre del responsable"></label></div><label>Observaciones opcionales<textarea id="rpt17notes" maxlength="400" rows="3" placeholder="Sector, fecha de levantamiento, alcance, criterios…"></textarea></label><div id="rpt17preview"></div>';
+const rptMetric17=el('div','rpt17metrics');$('volResult').before(rptMetric17);
+const rptOpen17=btn($('calculate').parentElement,'Ver informe / PDF',openReport17);rptOpen17.id='report17open';$('calculate').after(rptOpen17);
+const rptHost17=btn(hostBar16,'Informe PDF',openReport17);
+const rptSide17=btn(right,'Informe PDF de cubicación',openReport17);$('cadResults').after(rptSide17);
+$('report17close').onclick=()=>rptDialog17.close();
+$('report17refresh').onclick=()=>{try{previewReport17()}catch(e){$('rpt17status').textContent=e.message}};
+$('report17download').onclick=()=>{try{const pages=makeReportPages17();const blob=pdfFromCanvases17(pages),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='Informe_Cubicacion_'+new Date().toISOString().slice(0,10)+'.pdf';if(rptDialog17.open)rptDialog17.close();downloadAnchor16(a);message('Informe PDF de cubicación preparado.')}catch(e){$('rpt17status').textContent=e.message;message(e.message)}};
+const fmt17=(v,d=3)=>Number(v).toLocaleString('es-CL',{minimumFractionDigits:d,maximumFractionDigits:d});
+function resetReport17(){report17=null;reportPages17=[];rptMetric17.replaceChildren();rptMetric17.hidden=true}
+function reportSignature17(){return [library[$('initial').selectedIndex],library[$('final').selectedIndex],$('cellSize').value,$('heightTol').value]}
+function validReport17(){return report17&&reportSignature17().every((v,i)=>v===report17.signature[i])}
+for(const id of ['initial','final','cellSize','heightTol'])$(id).addEventListener(id==='initial'||id==='final'?'change':'input',resetReport17);
+function statTerrain17(t){
+ const b={xmin:Infinity,xmax:-Infinity,ymin:Infinity,ymax:-Infinity,zmin:Infinity,zmax:-Infinity,count:0,faces:t.faces?.length||0};
+ const add=(x,y,z)=>{if(![x,y,z].every(Number.isFinite))return;b.xmin=Math.min(b.xmin,x);b.xmax=Math.max(b.xmax,x);b.ymin=Math.min(b.ymin,y);b.ymax=Math.max(b.ymax,y);b.zmin=Math.min(b.zmin,z);b.zmax=Math.max(b.zmax,z);b.count++};
+ if(t.grid){for(const [key,z] of t.grid.nodes){const n=key.split(',').map(Number);add(n[0],n[1],z)}}else for(const p of t.points||[])add(p.x,p.y,p.z);
+ return b;
+}
+function union17(a,b){const out={};for(const k of ['xmin','ymin','zmin'])out[k]=Math.min(a[k],b[k]);for(const k of ['xmax','ymax','zmax'])out[k]=Math.max(a[k],b[k]);return out}
+function prepareReport17(a,b,tol){
+ const sa=statTerrain17(a),sb=statTerrain17(b),box=union17(sa,sb);
+ const overlap={xmin:Math.max(sa.xmin,sb.xmin),xmax:Math.min(sa.xmax,sb.xmax),ymin:Math.max(sa.ymin,sb.ymin),ymax:Math.min(sa.ymax,sb.ymax)};
+ const w=Math.max(1e-9,overlap.xmax-overlap.xmin),h=Math.max(1e-9,overlap.ymax-overlap.ymin),scale=900/Math.max(w,h),W=Math.max(1,Math.ceil(w*scale)),H=Math.max(1,Math.ceil(h*scale)),mask=new Uint8Array(W*H);
+ function visit(x,y,dx,dy,d){const bit=d>tol?2:d< -tol?1:4;
+  const x0=Math.max(0,Math.min(W-1,Math.floor((x-overlap.xmin)*scale))),x1=Math.max(x0,Math.min(W-1,Math.ceil((x+dx-overlap.xmin)*scale)-1));
+  const y0=Math.max(0,Math.min(H-1,Math.floor((overlap.ymax-y-dy)*scale))),y1=Math.max(y0,Math.min(H-1,Math.ceil((overlap.ymax-y)*scale)-1));
+  for(let j=y0;j<=y1;j++)for(let i=x0;i<=x1;i++)mask[j*W+i]|=bit;
+ }
+ return {sa,sb,box,overlap,scale,W,H,mask,visit};
+}
+function finishReport17(a,b,h,tol,r,capture){
+ report17={a,b,h,tol,r:{...r},capture,signature:reportSignature17(),date:new Date(),crs:geo.configured?'WGS84 / UTM '+geo.zone+' '+(geo.hem==='S'?'Sur':'Norte'):'Sistema de coordenadas no configurado'};
+ rptMetric17.hidden=false;
+ for(const [title,value,unit,color] of [['Desmonte',r.cut,'m³','#b85b39'],['Terraplén',r.fill,'m³','#17849b'],['Balance (D − T)',r.cut-r.fill,'m³','#6570a2'],['Área común',r.area,'m²','#39836e']]){const d=el('div',null,rptMetric17);d.style.borderLeftColor=color;el('span',null,d).textContent=title;el('b',null,d).textContent=fmt17(value)+' '+unit}
+}
+function openReport17(){if(!validReport17()){panel('Volúmenes');message('Selecciona ambas superficies y pulsa Calcular volumen antes de generar el informe.');return}try{previewReport17();if(!rptDialog17.open)rptDialog17.showModal()}catch(e){message('No se pudo preparar el informe: '+e.message)}}
+function previewReport17(){reportPages17=makeReportPages17();$('rpt17preview').replaceChildren(...reportPages17);$('rpt17status').textContent='Vista previa · '+reportPages17.length+' páginas A4 · '+report17.a.name+' → '+report17.b.name}
+const ink17='#19374d',muted17='#536b7c',line17='#d6e3ea',cut17='#bd553a',fill17='#16839a',neutral17='#b1bfc5';
+function canvas17(w=1240,h=1754){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+function tx17(ctx,t,x,y,size=24,color=ink17,bold=false,align='left'){ctx.font=(bold?'bold ':'')+size+'px Arial,sans-serif';ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='alphabetic';ctx.fillText(String(t),x,y)}
+function fitText17(ctx,t,x,y,width,size=24,color=ink17,bold=false){ctx.font=(bold?'bold ':'')+size+'px Arial,sans-serif';let v=String(t);while(v.length>1&&ctx.measureText(v).width>width){v=v.slice(0,-1)}if(v!==String(t)){while(v.length>1&&ctx.measureText(v+'…').width>width)v=v.slice(0,-1);v+='…'}tx17(ctx,v,x,y,size,color,bold)}
+function wrap17(ctx,t,x,y,w,size=24,color=muted17,max=5){ctx.font=size+'px Arial,sans-serif';const words=String(t).replace(/\s+/g,' ').trim().split(' ');let rows=[],row='';for(let word of words){if(ctx.measureText(word).width>w){if(row){rows.push(row);row=''}while(ctx.measureText(word).width>w&&word.length>1){let n=word.length;while(n>1&&ctx.measureText(word.slice(0,n)).width>w)n--;rows.push(word.slice(0,n));word=word.slice(n)}}const next=row?row+' '+word:word;if(row&&ctx.measureText(next).width>w){rows.push(row);row=word}else row=next}if(row)rows.push(row);for(let i=0;i<Math.min(rows.length,max);i++)fitText17(ctx,rows[i]+(i===max-1&&rows.length>max?'…':''),x,y+i*(size+9),w,size,color);return y+Math.min(rows.length,max)*(size+9)}
+function rect17(c,x,y,w,h,col,border){c.fillStyle=col;c.fillRect(x,y,w,h);if(border){c.strokeStyle=border;c.lineWidth=2;c.strokeRect(x,y,w,h)}}
+function lineRpt17(c,x,y,x2,y2,col=line17,weight=2){c.strokeStyle=col;c.lineWidth=weight;c.beginPath();c.moveTo(x,y);c.lineTo(x2,y2);c.stroke()}
+function pageReport17(index,title,sub,meta){const cv=canvas17(),c=cv.getContext('2d');rect17(c,0,0,1240,1754,'#fff');rect17(c,0,0,1240,142,ink17);rect17(c,0,0,14,142,'#2da6b5');tx17(c,'JFS ASESORÍAS',64,62,31,'#fff',true);tx17(c,'TOPOGRAFÍA  /  MOVIMIENTO DE TIERRAS',64,104,20,'#afdbe5');tx17(c,'INFORME TÉCNICO',1176,60,20,'#fff',true,'right');tx17(c,'V17  |  '+meta.date,1176,103,20,'#afdbe5',false,'right');tx17(c,title,64,218,45,ink17,true);wrap17(c,sub,64,258,1112,23,muted17,2);lineRpt17(c,64,1660,1176,1660);fitText17(c,meta.project,64,1695,820,19,muted17,true);tx17(c,'www.JFSasesorias.org  ·  Creado por W. Campos',64,1725,18,muted17);tx17(c,index+' / 3',1176,1725,20,muted17,true,'right');return {cv,c}}
+function section17(c,t,y){tx17(c,t,64,y,29,ink17,true);lineRpt17(c,64,y+14,1176,y+14)}
+function table17(c,rows,x,y,w,rowH=53){for(let i=0;i<rows.length;i++){const [a,b]=rows[i];rect17(c,x,y+i*rowH,w,rowH,i%2?'#f6f9fa':'#edf3f6');fitText17(c,a,x+16,y+i*rowH+34,w*.53-24,23,muted17);c.font='bold 23px Arial';const val=String(b);let size=23;while(c.measureText(val).width>w*.44&&size>15){size--;c.font='bold '+size+'px Arial'}tx17(c,val,x+w-16,y+i*rowH+34,size,ink17,true,'right')}}
+function projection17(box,x,y,w,h){const s=Math.min(w/Math.max(box.xmax-box.xmin,1e-9),h/Math.max(box.ymax-box.ymin,1e-9)),cx=(box.xmin+box.xmax)/2,cy=(box.ymin+box.ymax)/2;return {s,p:(X,Y)=>[x+w/2+(X-cx)*s,y+h/2-(Y-cy)*s]}}
+function levelColor17(z,min,max){const f=Math.max(0,Math.min(1,(z-min)/(max-min||1)));return 'hsl('+(202-159*f)+', 46%, '+(43+18*f)+'%)'}
+function terrainPlan17(c,t,b,x,y,w,h){
+ rect17(c,x,y,w,h,'#f6f9fa',line17);
+ const {p,s}=projection17(b,x+20,y+20,w-40,h-40);c.save();c.beginPath();c.rect(x+1,y+1,w-2,h-2);c.clip();
+ if(t.grid){const g=t.grid,stepX=Math.max(1,g.dx*s),stepY=Math.max(1,g.dy*s);for(const [key,z] of g.nodes){const [X,Y]=key.split(',').map(Number);const q=p(X,Y);c.fillStyle=levelColor17(z,b.zmin,b.zmax);c.fillRect(q[0]-Math.min(stepX,5)/2,q[1]-Math.min(stepY,5)/2,Math.min(stepX,5),Math.min(stepY,5));}}
+ else {for(const tri of t.faces){c.beginPath();tri.forEach((v,i)=>{const q=p(v.x,v.y);i?c.lineTo(...q):c.moveTo(...q)});c.closePath();c.fillStyle=levelColor17(tri.reduce((sum,v)=>sum+v.z,0)/3,b.zmin,b.zmax);c.fill();if(t.faces.length<35000){c.lineWidth=.65;c.strokeStyle='#294c5c66';c.stroke()}}}
+ c.restore();const ruler=Math.pow(10,Math.floor(Math.log10(Math.max(1e-9,w*.22/s)))) ;const len=ruler*s;lineRpt17(c,x+18,y+h-16,x+18+len,y+h-16,ink17,4);tx17(c,fmt17(ruler,ruler<1?3:0)+' m',x+18,y+h-25,17,ink17,true);tx17(c,'N ↑',x+w-14,y+30,20,ink17,true,'right');
+}
+function iso17(c,t,b,x,y,w,h){
+ rect17(c,x,y,w,h,'#f6f9fa',line17);
+ const cx=(b.xmin+b.xmax)/2,cy=(b.ymin+b.ymax)/2,cz=(b.zmin+b.zmax)/2;
+ const raw=(X,Y,Z)=>[(X-cx)*.866-(Y-cy)*.866, (X-cx)*.42+(Y-cy)*.42-(Z-cz)*.85];
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+ for(const X of [b.xmin,b.xmax])for(const Y of [b.ymin,b.ymax])for(const Z of [b.zmin,b.zmax]){const q=raw(X,Y,Z);xmin=Math.min(xmin,q[0]);xmax=Math.max(xmax,q[0]);ymin=Math.min(ymin,q[1]);ymax=Math.max(ymax,q[1])}
+ const s=Math.min((w-36)/(xmax-xmin||1),(h-36)/(ymax-ymin||1)),pr=(X,Y,Z)=>{const q=raw(X,Y,Z);return [x+w/2+(q[0]-(xmin+xmax)/2)*s,y+h/2+(q[1]-(ymin+ymax)/2)*s]};
+ c.save();c.beginPath();c.rect(x+1,y+1,w-2,h-2);c.clip();
+ if(t.grid){for(const [key,z] of t.grid.nodes){const [X,Y]=key.split(',').map(Number),q=pr(X,Y,z);c.fillStyle=levelColor17(z,b.zmin,b.zmax);c.fillRect(q[0],q[1],2.5,2.5)}}
+ else {const sorted=t.faces.slice().sort((a,b)=>a.reduce((s,p)=>s+(p.x-cx)+(p.y-cy),0)-b.reduce((s,p)=>s+(p.x-cx)+(p.y-cy),0));for(const tri of sorted){c.beginPath();tri.forEach((v,i)=>i?c.lineTo(...pr(v.x,v.y,v.z)):c.moveTo(...pr(v.x,v.y,v.z)));c.closePath();c.fillStyle=levelColor17(tri.reduce((s,p)=>s+p.z,0)/3,b.zmin,b.zmax);c.fill();if(sorted.length<35000){c.strokeStyle='#23425177';c.lineWidth=.7;c.stroke()}}}c.restore()
+}
+function cellMap17(c,cap,x,y,w,h){rect17(c,x,y,w,h,'#f6f9fa',line17);const m=canvas17(cap.W,cap.H),ctx=m.getContext('2d'),im=ctx.createImageData(cap.W,cap.H),palette={1:[189,85,58],2:[22,131,154],4:[177,191,197],3:[119,93,157],5:[119,93,157],6:[119,93,157],7:[119,93,157]};for(let i=0;i<cap.mask.length;i++){const col=palette[cap.mask[i]];if(col){im.data.set([...col,255],i*4)}}ctx.putImageData(im,0,0);const s=Math.min((w-46)/cap.W,(h-46)/cap.H),sw=cap.W*s,sh=cap.H*s;c.imageSmoothingEnabled=false;c.drawImage(m,x+(w-sw)/2,y+(h-sh)/2,sw,sh);c.imageSmoothingEnabled=true;const pixelsPerMeter=s*cap.scale,ruler=Math.pow(10,Math.floor(Math.log10(w*.2/pixelsPerMeter)));lineRpt17(c,x+18,y+h-14,x+18+ruler*pixelsPerMeter,y+h-14,ink17,4);tx17(c,fmt17(ruler,ruler<1?3:0)+' m',x+18,y+h-23,17,ink17,true);tx17(c,'N ↑',x+w-14,y+32,21,ink17,true,'right')}
+function makeReportPages17(){
+ if(!validReport17())throw Error('El cálculo no está actualizado. Vuelve a calcular antes de emitir el informe.');
+ const {a,b,h,tol,r,capture:cap,date}=report17,crs=geo.configured?'WGS84 / UTM '+geo.zone+' '+(geo.hem==='S'?'Sur':'Norte'):'Sistema de coordenadas no configurado',meta={date:date.toLocaleDateString('es-CL'),project:$('rpt17project').value.trim()||'Proyecto sin nombre',author:$('rpt17author').value.trim()||'No indicado',notes:$('rpt17notes').value.trim()},pages=[];
+ let p=pageReport17(1,'Informe de cubicación','Resumen de volúmenes y superficies evaluadas',meta),c=p.c;pages.push(p.cv);
+ tx17(c,'PROYECTO / OBRA',64,328,19,muted17,true);fitText17(c,meta.project,64,367,1112,30,ink17,true);
+ tx17(c,'RESPONSABLE',64,411,19,muted17,true);fitText17(c,meta.author,64,446,1112,24);
+ const metrics=[['DESMONTE',r.cut,'m³',cut17],['TERRAPLÉN',r.fill,'m³',fill17],['BALANCE D − T',r.cut-r.fill,'m³',ink17],['ÁREA COMÚN',r.area,'m²','#39836e']];
+ metrics.forEach(([label,val,unit,col],i)=>{const x=64+i%2*562,y=485+Math.floor(i/2)*147;rect17(c,x,y,550,134,'#f2f6f8');rect17(c,x,y,7,134,col);tx17(c,label,x+24,y+36,21,col,true);fitText17(c,fmt17(val)+' '+unit,x+24,y+94,502,37,ink17,true)});
+ section17(c,'Desglose de áreas y parámetros',823);
+ table17(c,[['Área de desmonte',fmt17(r.cutArea)+' m²'],['Área de terraplén',fmt17(r.fillArea)+' m²'],['Área dentro de tolerancia',fmt17(r.neutralArea)+' m²'],['Celdas completas comunes',fmt17(r.cells,0)],['Dimensión de celda',a.grid?fmt17(a.grid.dx)+' × '+fmt17(a.grid.dy)+' m':fmt17(h)+' × '+fmt17(h)+' m'],['Tolerancia vertical',fmt17(tol)+' m'],['Referencia de coordenadas',crs]],64,851,1112,53);
+ section17(c,'Distribución del área común',1284);
+ let ux=64;for(const [v,col] of [[r.cutArea,cut17],[r.fillArea,fill17],[r.neutralArea,neutral17]]){const w=1112*v/r.area;rect17(c,ux,1312,w,35,col);ux+=w}
+ [['Desmonte',r.cutArea,cut17],['Terraplén',r.fillArea,fill17],['Tolerancia',r.neutralArea,neutral17]].forEach(([label,v,col],i)=>{const xx=64+i*371;rect17(c,xx,1370,21,21,col);tx17(c,label+' '+fmt17(v/r.area*100,1)+' %',xx+31,1389,21,ink17,true)});
+ wrap17(c,'Balance positivo: excedente de desmonte. Balance negativo: déficit de material de terraplén. Volúmenes geométricos sin factores de esponjamiento, compactación ni transporte.',64,1450,1112,23,muted17,3);
+ if(meta.notes){tx17(c,'Observaciones',64,1550,23,ink17,true);wrap17(c,meta.notes,64,1582,1112,19,muted17,3)}
+ p=pageReport17(2,'Superficies de cálculo','Vista en planta y perspectiva con extensión y escala gráfica comunes',meta);c=p.c;pages.push(p.cv);
+ for(const [i,t,st,label] of [[0,a,cap.sa,'A  ·  SUPERFICIE INICIAL'],[1,b,cap.sb,'B  ·  SUPERFICIE FINAL']]){const x=64+i*566;tx17(c,label,x,326,23,ink17,true);fitText17(c,t.name,x,360,546,24);terrainPlan17(c,t,cap.box,x,384,546,435);iso17(c,t,cap.box,x,841,546,367);table17(c,[[t.grid?'Nodos MLL':'Puntos',fmt17(st.count,0)],[t.grid?'Tipo de datos':'Triángulos',t.grid?'Malla regular':fmt17(st.faces,0)],['Cota mínima',fmt17(st.zmin)+' m'],['Cota máxima',fmt17(st.zmax)+' m']],x,1232,546,54)}
+ tx17(c,'Escala cromática compartida de cotas',64,1496,22,ink17,true);for(let i=0;i<250;i++)rect17(c,64+i*4.448,1514,4.6,26,levelColor17(cap.box.zmin+(cap.box.zmax-cap.box.zmin)*i/249,cap.box.zmin,cap.box.zmax));tx17(c,fmt17(cap.box.zmin)+' m',64,1573,21,muted17);tx17(c,fmt17(cap.box.zmax)+' m',1176,1573,21,muted17,false,'right');wrap17(c,'Color por cota media de triángulo (TIN) o cota de nodo (MLL). Las vistas son gráficas; el cálculo conserva las coordenadas originales.',64,1610,1112,19,muted17,2);
+ p=pageReport17(3,'Comparación de superficies','Mapa de celdas comunes clasificadas por diferencia de cota media',meta);c=p.c;pages.push(p.cv);
+ cellMap17(c,cap,64,325,1112,640);
+ [['Desmonte',cut17],['Terraplén',fill17],['Tolerancia',neutral17],['Mixto a esta resolución','#775d9d']].forEach(([label,col],i)=>{const x=64+(i%2)*565,y=995+Math.floor(i/2)*43;rect17(c,x,y,27,27,col);tx17(c,label,x+38,y+23,23,ink17)});
+ wrap17(c,'Blanco: sin celda completa común. Morado: más de una clase coincide en un píxel por la resolución gráfica. La leyenda representa clasificación, no espesor de corte o relleno.',64,1106,1112,21,muted17,3);
+ section17(c,'Extensión de referencia (X/Y originales)',1212);
+ table17(c,[['Este / X mínimo – máximo',fmt17(cap.overlap.xmin,2)+' / '+fmt17(cap.overlap.xmax,2)+' m'],['Norte / Y mínimo – máximo',fmt17(cap.overlap.ymin,2)+' / '+fmt17(cap.overlap.ymax,2)+' m']],64,1240,1112,53);
+ section17(c,'Método y alcance',1400);
+ wrap17(c,'Se comparan las cotas medias de los cuatro vértices de cada celda completa común. ΔZ = cota media B − cota media A. Si ΔZ supera la tolerancia, corresponde a terraplén; si es inferior a la tolerancia negativa, a desmonte. Cada volumen suma área de celda por diferencia vertical absoluta. Las celdas dentro de tolerancia sólo aportan área. El informe conserva los resultados del motor original.',64,1447,1112,22,muted17,6);
+ return pages;
+}
+// PDF multipágina A4 sin librerías externas, con imágenes de página a ~150 ppp.
+function pdfFromCanvases17(pages){
+ const enc=new TextEncoder(),parts=[],offsets=[0];let length=0;
+ const append=v=>{const a=typeof v==='string'?enc.encode(v):v;parts.push(a);length+=a.length};
+ const obj=(id,body,bytes)=>{offsets[id]=length;append(id+' 0 obj\n'+body);if(bytes){append('\nstream\n');append(bytes);append('\nendstream')}append('\nendobj\n')};
+ append('%PDF-1.4\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+ obj(2,'<< /Type /Pages /Count '+pages.length+' /Kids ['+pages.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>');
+ pages.forEach((cv,i)=>{const p=3+i*3,im=p+1,co=p+2,b64=cv.toDataURL('image/jpeg',.95).split(',')[1],bin=atob(b64),bytes=Uint8Array.from(bin,t=>t.charCodeAt(0)),stream=enc.encode('q 595.28 0 0 841.89 0 0 cm /Im0 Do Q\n');obj(p,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im0 '+im+' 0 R >> >> /Contents '+co+' 0 R >>');obj(im,'<< /Type /XObject /Subtype /Image /Width '+cv.width+' /Height '+cv.height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+bytes.length+' >>',bytes);obj(co,'<< /Length '+stream.length+' >>',stream)});
+ const xref=length;append('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)append(String(offsets[i]).padStart(10,'0')+' 00000 n \n');append('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');return new Blob(parts,{type:'application/pdf'})
+}
+resetReport17();
 
 </script></html>
